@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Child Safety Standards - Anchor Heart</title>
+    <meta
+      name="description"
+      content="Child Safety Standards and Age Restrictions for Anchor Heart - Adults Only Dating Platform"
+    />
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-[#0a0a0a] text-white overflow-x-hidden">
+    <!-- Animated Background -->
+    <div class="fixed inset-0 z-0">
+      <div class="gradient-bg"></div>
+      <div class="stars"></div>
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-500"
+      id="navbar"
+    >
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+          <!-- Logo -->
+          <div class="flex items-center space-x-3" data-aos="fade-right">
+            <a href="index.html" class="flex items-center space-x-3">
+              <div class="relative group cursor-pointer">
+                <img
+                  src="logo.jpeg"
+                  class="size-14 rounded-full object-cover"
+                  alt="Anchor Heart Logo"
+                />
+              </div>
+              <div>
+                <h1
+                  class="text-2xl font-bold bg-gradient-to-r from-[#FFF59D] via-[#E53935] to-[#FFF59D] bg-clip-text text-transparent"
+                >
+                  Anchor Heart
+                </h1>
+                <p class="text-xs text-gray-400">Find Your Anchor</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Back to Home Button -->
+          <div class="flex items-center space-x-4" data-aos="fade-left">
+            <a
+              href="index.html"
+              class="hidden md:block px-6 py-3 bg-gradient-to-r from-[#FFF59D] via-[#E53935] to-[#FFF59D] rounded-full font-semibold text-black hover:shadow-lg hover:shadow-[#E53935]/50 transition-all hover:scale-105"
+            >
+              Back to Home
+            </a>
+            <a href="index.html" class="md:hidden text-white">
+              <svg
+                class="w-7 h-7"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M10 19l-7-7m0 0l7-7m-7 7h18"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="relative min-h-screen pt-32 pb-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <!-- Page Header -->
+        <div class="text-center mb-16" data-aos="fade-up">
+          <span
+            class="inline-block px-4 py-2 bg-[#E53935]/20 border border-[#E53935]/30 rounded-full text-sm font-medium text-[#FFF59D] mb-6"
+          >
+            18+ Only Platform
+          </span>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-black mb-6">
+            <span
+              class="bg-gradient-to-r from-[#FFF59D] via-[#E53935] to-[#FFF59D] bg-clip-text text-transparent"
+            >
+              Child Safety Standards
+            </span>
+          </h1>
+          <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+            Our dating application is strictly intended for adults aged 18 years
+            and above. We are committed to protecting children and preventing
+            any form of child sexual abuse or exploitation (CSAE).
+          </p>
+        </div>
+
+        <!-- Age Restriction Section -->
+        <div
+          class="glass-card p-8 md:p-12 rounded-3xl mb-8"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#E53935]/10 to-[#FFF59D]/10 rounded-3xl pointer-events-none"
+          ></div>
+
+          <div class="relative z-10">
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-[#E53935] to-[#FFF59D] rounded-2xl flex items-center justify-center flex-shrink-0"
+              >
+                <svg
+                  class="w-8 h-8 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"
+                  />
+                </svg>
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold">Age Restriction</h2>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <div
+                  class="w-6 h-6 bg-[#E53935] rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </div>
+                <p class="text-lg text-gray-300">
+                  This app is
+                  <span class="font-bold text-[#E53935]"
+                    >not designed for children</span
+                  >.
+                </p>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div
+                  class="w-6 h-6 bg-[#E53935] rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </div>
+                <p class="text-lg text-gray-300">
+                  Users must be
+                  <span class="font-bold text-[#FFF59D]"
+                    >at least 18 years old</span
+                  >
+                  to register and use the app.
+                </p>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div
+                  class="w-6 h-6 bg-[#E53935] rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                >
+                  <svg
+                    class="w-4 h-4 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </div>
+                <p class="text-lg text-gray-300">
+                  We use
+                  <span class="font-bold text-white">age-gating measures</span>
+                  to restrict access by minors.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reporting and Enforcement Section -->
+        <div
+          class="glass-card p-8 md:p-12 rounded-3xl mb-8"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#FFF59D]/10 to-[#E53935]/10 rounded-3xl pointer-events-none"
+          ></div>
+
+          <div class="relative z-10">
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-[#FFF59D] to-[#E53935] rounded-2xl flex items-center justify-center flex-shrink-0"
+              >
+                <svg
+                  class="w-8 h-8 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
+                  />
+                </svg>
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold">
+                Reporting & Enforcement
+              </h2>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <div
+                  class="w-6 h-6 bg-[#FFF59D] rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                >
+                  <svg
+                    class="w-4 h-4 text-black"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </div>
+                <p class="text-lg text-gray-300">
+                  Users can
+                  <span class="font-bold text-white"
+                    >report profiles suspected to involve minors</span
+                  >
+                  by contacting us directly.
+                </p>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div
+                  class="w-6 h-6 bg-[#FFF59D] rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                >
+                  <svg
+                    class="w-4 h-4 text-black"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </div>
+                <p class="text-lg text-gray-300">
+                  Users can
+                  <span class="font-bold text-white"
+                    >report messages and in-app content</span
+                  >
+                  using the reporting feature available within the app.
+                </p>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div
+                  class="w-6 h-6 bg-[#FFF59D] rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                >
+                  <svg
+                    class="w-4 h-4 text-black"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </div>
+                <p class="text-lg text-gray-300">
+                  Any account found to be associated with underage users or
+                  content involving minors will be
+                  <span class="font-bold text-[#E53935]"
+                    >immediately removed and permanently banned</span
+                  >.
+                </p>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div
+                  class="w-6 h-6 bg-[#FFF59D] rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                >
+                  <svg
+                    class="w-4 h-4 text-black"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </div>
+                <p class="text-lg text-gray-300">
+                  Content related to child sexual abuse or exploitation is
+                  <span class="font-bold text-[#E53935]"
+                    >reported to relevant authorities</span
+                  >
+                  in accordance with applicable laws.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Information Section -->
+        <div
+          class="glass-card p-8 md:p-12 rounded-3xl mb-8"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#E53935]/10 to-[#FFF59D]/10 rounded-3xl pointer-events-none"
+          ></div>
+
+          <div class="relative z-10">
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-[#E53935] to-[#FFF59D] rounded-2xl flex items-center justify-center flex-shrink-0"
+              >
+                <svg
+                  class="w-8 h-8 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                  />
+                </svg>
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold">
+                Contact Information
+              </h2>
+            </div>
+
+            <p class="text-lg text-gray-300 mb-8">
+              If you suspect a user may be under the age of 18 or involved in
+              prohibited behavior, please contact us immediately:
+            </p>
+
+            <!-- Email Contact Card -->
+            <div
+              class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8"
+            >
+              <div class="flex flex-col md:flex-row items-center gap-6">
+                <div
+                  class="w-16 h-16 bg-gradient-to-br from-[#FFF59D] to-[#E53935] rounded-xl flex items-center justify-center flex-shrink-0"
+                >
+                  <span class="text-3xl">📧</span>
+                </div>
+                <div class="text-center md:text-left flex-1">
+                  <p class="text-sm text-gray-400 mb-2">Report via Email:</p>
+                  <a
+                    href="mailto:support@anchordating.com?subject=Child%20Safety%20Report"
+                    class="text-xl md:text-2xl font-bold bg-gradient-to-r from-[#FFF59D] to-[#E53935] bg-clip-text text-transparent hover:scale-105 transition-transform inline-block"
+                  >
+                    support@anchordating.com
+                  </a>
+                </div>
+                <a
+                  href="mailto:support@anchordating.com?subject=Child%20Safety%20Report"
+                  class="px-6 py-3 bg-gradient-to-r from-[#E53935] to-[#FFF59D] rounded-full font-semibold text-black hover:scale-105 transition-transform"
+                >
+                  Report Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Related Policies Section -->
+        <div
+          class="glass-card p-8 md:p-12 rounded-3xl"
+          data-aos="fade-up"
+          data-aos-delay="400"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#FFF59D]/10 to-[#E53935]/10 rounded-3xl pointer-events-none"
+          ></div>
+
+          <div class="relative z-10">
+            <div class="flex items-center gap-4 mb-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-[#FFF59D] to-[#E53935] rounded-2xl flex items-center justify-center flex-shrink-0"
+              >
+                <svg
+                  class="w-8 h-8 text-black"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                  />
+                </svg>
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold">Related Policies</h2>
+            </div>
+
+            <p class="text-lg text-gray-300 mb-6">
+              For more information about how we handle user data and safety,
+              please review our related policies:
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-4">
+              <a
+                href="privacy-policy.html"
+                class="bg-white/5 backdrop-blur-md border border-white/10 rounded-xl p-6 hover:bg-white/10 hover:scale-105 transition-all group"
+              >
+                <div class="flex items-center gap-4">
+                  <div
+                    class="w-12 h-12 bg-gradient-to-br from-[#FFF59D] to-[#E53935] rounded-lg flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-6 h-6 text-black"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3
+                      class="font-bold text-lg mb-1 group-hover:text-[#FFF59D] transition"
+                    >
+                      Privacy Policy
+                    </h3>
+                    <p class="text-sm text-gray-400">
+                      Learn how we protect your data
+                    </p>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="account-deletion.html"
+                class="bg-white/5 backdrop-blur-md border border-white/10 rounded-xl p-6 hover:bg-white/10 hover:scale-105 transition-all group"
+              >
+                <div class="flex items-center gap-4">
+                  <div
+                    class="w-12 h-12 bg-gradient-to-br from-[#E53935] to-[#FFF59D] rounded-lg flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-6 h-6 text-black"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3
+                      class="font-bold text-lg mb-1 group-hover:text-[#E53935] transition"
+                    >
+                      Account Deletion
+                    </h3>
+                    <p class="text-sm text-gray-400">Request account removal</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Emergency Notice -->
+        <div
+          class="mt-12 bg-[#E53935]/20 border-2 border-[#E53935] rounded-2xl p-8 text-center"
+          data-aos="fade-up"
+          data-aos-delay="500"
+        >
+          <div class="flex justify-center mb-4">
+            <div
+              class="w-16 h-16 bg-[#E53935] rounded-full flex items-center justify-center"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
+                />
+              </svg>
+            </div>
+          </div>
+          <h3 class="text-2xl font-bold mb-3 text-white">
+            Zero Tolerance Policy
+          </h3>
+          <p class="text-lg text-gray-200">
+            We have a
+            <span class="font-bold text-[#FFF59D]">zero tolerance policy</span>
+            for any form of child exploitation or abuse. All violations will be
+            immediately reported to law enforcement authorities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative py-12 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <!-- Logo -->
+        <div class="flex items-center justify-center gap-3 mb-8">
+          <div
+            class="w-10 h-10 bg-gradient-to-br from-[#FFF59D] to-[#E53935] rounded-xl flex items-center justify-center"
+          >
+            <img
+              src="logo.jpeg"
+              class="w-8 h-8 rounded-full object-cover"
+              alt="Anchor Heart Logo"
+            />
+          </div>
+          <h3 class="text-xl font-bold">Anchor Heart</h3>
+        </div>
+
+        <!-- Links -->
+        <div class="mb-8 flex flex-wrap justify-center gap-6">
+          <a
+            href="index.html"
+            class="text-gray-400 hover:text-white transition text-sm"
+            >Home</a
+          >
+          <a
+            href="privacy-policy.html"
+            class="text-gray-400 hover:text-white transition text-sm"
+            >Privacy Policy</a
+          >
+          <a
+            href="child-safety.html"
+            class="text-gray-400 hover:text-white transition text-sm"
+            >Child Safety</a
+          >
+          <a
+            href="account-deletion.html"
+            class="text-gray-400 hover:text-white transition text-sm"
+            >Account Deletion</a
+          >
+        </div>
+
+        <!-- Copyright -->
+        <div class="text-gray-500 text-xs">
+          <p>© 2025 Anchor. All Rights Reserved.</p>
+          <p class="mt-2">This platform is for adults 18+ only.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              poppins: ["Poppins", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                DEFAULT: "#500E10",
+                50: "#fdf2f2",
+                100: "#fde8e8",
+                200: "#fbd5d5",
+                300: "#f8b4b4",
+                400: "#f98080",
+                500: "#f05252",
+                600: "#e02424",
+                700: "#c81e1e",
+                800: "#500E10",
+                900: "#771D1D",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+    <script>
+      // Initialize AOS
+      AOS.init({
+        duration: 800,
+        easing: "ease-out-cubic",
+        once: true,
+        offset: 80,
+      });
+    </script>
+  </body>
+</html>
