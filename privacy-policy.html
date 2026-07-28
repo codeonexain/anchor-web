@@ -3,285 +3,159 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy - Anchor Heart</title>
-    <!-- TailwindCSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts -->
+    <title>Privacy Policy — Anchor World</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Anchor World, the topic community app."
+    />
+    <meta name="theme-color" content="#BA0C2F" />
+    <link rel="icon" href="logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Custom Styles -->
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body class="bg-[#0a0a0a] text-white overflow-x-hidden">
-    <!-- Animated Background -->
-    <div class="fixed inset-0 z-0">
-      <div class="gradient-bg"></div>
-      <div class="stars"></div>
-      <div class="floating-shapes">
-        <div class="shape shape-1"></div>
-        <div class="shape shape-2"></div>
-        <div class="shape shape-3"></div>
-      </div>
-    </div>
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
 
-    <!-- Navigation -->
-    <nav
-      class="fixed top-0 left-0 right-0 z-50 transition-all duration-500"
-      id="navbar"
-    >
-      <div class="max-w-7xl mx-auto px-6 py-4">
-        <div class="flex items-center justify-between">
-          <!-- Logo -->
-          <a href="index.html" class="flex items-center space-x-3">
-            <div class="relative group cursor-pointer">
-              <img
-                src="logo.jpeg"
-                class="size-14 rounded-full object-cover"
-                alt="Anchor Heart Logo"
-              />
-            </div>
-            <div>
-              <h1
-                class="text-2xl font-bold bg-gradient-to-r from-[#FFF59D] via-[#E53935] to-[#FFF59D] bg-clip-text text-transparent"
-              >
-                Anchor Heart
-              </h1>
-              <p class="text-xs text-gray-400">Find Your Anchor</p>
-            </div>
-          </a>
-
-          <!-- Desktop Menu -->
-          <div class="hidden lg:flex items-center space-x-8">
-            <a
-              href="index.html#home"
-              class="nav-link relative text-sm font-medium"
-              >Home</a
-            >
-            <a
-              href="index.html#about"
-              class="nav-link relative text-sm font-medium"
-              >About</a
-            >
-            <a
-              href="index.html#features"
-              class="nav-link relative text-sm font-medium"
-              >Features</a
-            >
-            <a
-              href="index.html#download"
-              class="nav-link relative text-sm font-medium"
-              >Download</a
-            >
-          </div>
-
-          <!-- CTA Button -->
-          <div class="flex items-center space-x-4">
-            <a
-              href="index.html#download"
-              class="hidden md:block px-6 py-3 bg-gradient-to-r from-[#FFF59D] via-[#E53935] to-[#FFF59D] rounded-full font-semibold text-black hover:shadow-lg hover:shadow-[#E53935]/50 transition-all hover:scale-105"
-            >
-              Get Started
-            </a>
-          </div>
-        </div>
+    <nav class="site-nav scrolled" id="navbar">
+      <div class="nav-inner">
+        <a class="brand" href="index.html">
+          <img class="brand-logo" src="logo.png" alt="" width="44" height="44" />
+          <span class="brand-text">
+            <span class="brand-name">Anchor World</span>
+            <span class="brand-tag">Privacy</span>
+          </span>
+        </a>
+        <a class="btn btn-ghost nav-cta" href="index.html">Home</a>
+        <button class="menu-btn" id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
       </div>
     </nav>
 
-    <!-- Main Content -->
-    <div class="relative pt-24 md:pt-32 pb-12 md:pb-20 px-6">
-      <div class="max-w-4xl mx-auto">
-        <!-- Header -->
-        <div class="text-center mb-16" data-aos="fade-up">
-          <span
-            class="inline-block px-4 py-2 bg-[#E53935]/20 border border-[#E53935]/30 rounded-full text-sm font-medium text-[#FFF59D] mb-6"
-          >
-            Last Updated: November 15, 2025
-          </span>
-          <h1
-            class="text-4xl md:text-6xl font-black mb-6 bg-gradient-to-r from-[#FFF59D] via-[#E53935] to-[#FFF59D] bg-clip-text text-transparent"
-          >
-            Privacy Policy
-          </h1>
-          <p class="text-xl text-gray-400">
-            We are committed to protecting your privacy and ensuring the
-            security of your personal information.
-          </p>
-        </div>
-
-        <!-- content blocks -->
-        <div class="space-y-8">
-          <!-- Section 1 -->
-          <div class="glass-card p-8 md:p-12 rounded-3xl" data-aos="fade-up">
-            <h2 class="text-3xl font-bold mb-6 text-[#FFF59D]">
-              1. Information We Collect
-            </h2>
-
-            <h3 class="text-xl font-semibold mb-4 text-white">
-              1.1 Information You Provide to Us
-            </h3>
-            <p class="text-gray-300 leading-relaxed mb-4">
-              When you create an account and use our app, we collect:
-            </p>
-            <ul class="list-disc ml-6 space-y-2 text-gray-300 mb-6">
-              <li>
-                <strong class="text-white">Account Information:</strong> Email
-                address, password, full name, date of birth, and gender.
-              </li>
-              <li>
-                <strong class="text-white">Profile Information:</strong> Bio,
-                profile pictures, location, relationship goals, and interests.
-              </li>
-              <li>
-                <strong class="text-white">Communications:</strong> Messages you
-                send and receive through our app.
-              </li>
-            </ul>
-
-            <h3 class="text-xl font-semibold mb-4 text-white">
-              1.2 Information Automatically Collected
-            </h3>
-            <ul class="list-disc ml-6 space-y-2 text-gray-300">
-              <li>
-                <strong class="text-white">Usage Data:</strong> Online status,
-                last seen timestamp, and app usage patterns.
-              </li>
-              <li>
-                <strong class="text-white">Device Information:</strong>
-                Technical data for push notifications and app functionality.
-              </li>
-            </ul>
-          </div>
-
-          <!-- Section 2 -->
-          <div class="glass-card p-8 md:p-12 rounded-3xl" data-aos="fade-up">
-            <h2 class="text-3xl font-bold mb-6 text-[#FFF59D]">
-              2. How We Use Your Information
-            </h2>
-            <p class="text-gray-300 leading-relaxed mb-4">
-              We use the collected information to:
-            </p>
-            <ul class="list-disc ml-6 space-y-2 text-gray-300">
-              <li>Provide, maintain, and improve our services.</li>
-              <li>Facilitate matching and connections between users.</li>
-              <li>Send you notifications about new matches and messages.</li>
-              <li>Monitor for suspicious activity and ensure user safety.</li>
-              <li>Comply with legal obligations.</li>
-            </ul>
-          </div>
-
-          <!-- Section 3 -->
-          <div class="glass-card p-8 md:p-12 rounded-3xl" data-aos="fade-up">
-            <h2 class="text-3xl font-bold mb-6 text-[#FFF59D]">
-              3. Data Security
-            </h2>
-            <p class="text-gray-300 leading-relaxed">
-              We implement appropriate technical and organizational security
-              measures to protect your personal information, including
-              encryption of sensitive data, secure server infrastructure, and
-              regular security assessments. While we strive to protect your
-              information, no method of transmission over the internet is 100%
-              secure.
-            </p>
-          </div>
-
-          <!-- Section 4 -->
-          <div class="glass-card p-8 md:p-12 rounded-3xl" data-aos="fade-up">
-            <h2 class="text-3xl font-bold mb-6 text-[#FFF59D]">
-              4. Contact Us
-            </h2>
-            <p class="text-gray-300 leading-relaxed mb-4">
-              If you have any questions about this Privacy Policy, please
-              contact us at:
-            </p>
-            <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
-              <p class="text-[#FFF59D] font-semibold mb-1">Email</p>
-              <p class="text-white mb-4">privacy@anchordating.com</p>
-
-              <p class="text-[#FFF59D] font-semibold mb-1">Support</p>
-              <p class="text-white">support@anchordating.com</p>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="terms-of-service.html">Terms</a>
+      <a href="support.html">Support</a>
+      <a href="account-deletion.html">Delete account</a>
     </div>
 
-    <!-- Footer -->
-    <footer class="relative py-12 border-t border-white/10">
-      <div class="max-w-7xl mx-auto px-6 text-center">
-        <!-- Logo -->
-        <div class="flex items-center justify-center gap-3 mb-8">
-          <div
-            class="w-10 h-10 bg-gradient-to-br from-[#FFF59D] to-[#E53935] rounded-xl flex items-center justify-center"
-          >
-            <img
-              src="logo.jpeg"
-              class="w-8 h-8 rounded-full object-cover"
-              alt="Anchor Heart Logo"
-            />
+    <main class="legal-page">
+      <div class="wrap">
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Last updated: July 28, 2026 · Applies to the Anchor World mobile app and related services</p>
+
+        <article class="legal-card">
+          <h2>1. Who we are</h2>
+          <p>
+            Anchor World (“we”, “us”) is a topic-based community platform for adults (18+).
+            This policy explains what information we collect, how we use it, and the choices you have.
+            Contact: <a href="mailto:privacy@anchorworld.org">privacy@anchorworld.org</a>.
+          </p>
+
+          <h2>2. Information we collect</h2>
+          <p>Depending on how you use the app, we may collect:</p>
+          <ul>
+            <li><strong>Account data</strong> — email, password (hashed), name, and verification status.</li>
+            <li><strong>Profile data</strong> — photo, bio, topics/interests, city/country (if you choose), and optional intro media.</li>
+            <li><strong>Community content</strong> — posts, comments, media you upload, circle memberships, and shares.</li>
+            <li><strong>Communications</strong> — messages, voice notes, and related metadata needed to deliver chat.</li>
+            <li><strong>Calls</strong> — call session metadata (participants, duration, call type). Audio/video streams are processed to provide the call and are not stored as lasting recordings by default.</li>
+            <li><strong>Points &amp; purchases</strong> — Anchor Points balance/transactions and subscription status via our payment partner (e.g. Apple, Google, RevenueCat).</li>
+            <li><strong>Device &amp; notifications</strong> — device identifiers for push notifications (FCM), app version, and basic diagnostics.</li>
+            <li><strong>Safety signals</strong> — reports, blocks, and moderation actions you or we take.</li>
+          </ul>
+
+          <h2>3. How we use information</h2>
+          <ul>
+            <li>Provide and improve community features (circles, feed, chat, calls, points).</li>
+            <li>Authenticate you, secure accounts, and prevent abuse or fraud.</li>
+            <li>Send transactional notices (e.g. connection requests, messages, security alerts) and optional product updates you allow.</li>
+            <li>Process subscriptions and point-related unlocks.</li>
+            <li>Comply with law and enforce our Terms and community standards.</li>
+          </ul>
+          <div class="notice">
+            We do <strong>not</strong> operate a dating or matchmaking service. We do not sell your personal information.
           </div>
-          <h3 class="text-xl font-bold">Anchor Heart</h3>
-        </div>
 
-        <!-- Social Media -->
-        <div class="flex justify-center gap-6 mb-8">
-          <a
-            href="#"
-            class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition group"
-            title="Facebook"
-          >
-            <svg
-              class="w-6 h-6 text-white group-hover:scale-110 transition-transform"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
-              />
-            </svg>
-          </a>
-          <a
-            href="#"
-            class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition group"
-            title="Instagram"
-          >
-            <svg
-              class="w-6 h-6 text-white group-hover:scale-110 transition-transform"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
-              />
-            </svg>
-          </a>
-        </div>
+          <h2>4. Sharing</h2>
+          <p>We share data only as needed to run the service:</p>
+          <ul>
+            <li><strong>Other users</strong> — profile and content you make public or share in circles/chat.</li>
+            <li><strong>Service providers</strong> — hosting, analytics/diagnostics, push delivery, media processing, payments, and real-time communications (e.g. Agora for calls).</li>
+            <li><strong>Legal</strong> — when required by law or to protect users, rights, or safety.</li>
+          </ul>
 
-        <!-- Links -->
-        <div class="mb-8">
-          <a
-            href="privacy-policy.html"
-            class="text-gray-400 hover:text-white transition text-sm"
-            >Privacy Policy</a
-          >
-        </div>
+          <h2>5. Retention</h2>
+          <p>
+            We keep account and content data while your account is active.
+            After deletion requests, we remove or anonymize personal data within a reasonable period
+            (typically within 30 days), except where we must retain limited records for legal, security, or dispute reasons.
+          </p>
 
-        <!-- Copyright -->
-        <div class="text-gray-500 text-xs">
-          <p>© 2025 Anchor. All Right Reserved.</p>
-        </div>
+          <h2>6. Your choices &amp; rights</h2>
+          <ul>
+            <li>Update profile information in the app.</li>
+            <li>Control notification preferences in the app.</li>
+            <li>Block or report other users.</li>
+            <li>Request access, correction, or deletion via
+              <a href="account-deletion.html">Account Deletion</a> or
+              <a href="mailto:privacy@anchorworld.org">privacy@anchorworld.org</a>.</li>
+          </ul>
+          <p>
+            Depending on where you live (e.g. EEA/UK/California), you may have additional privacy rights.
+            Contact us to exercise them. We will not discriminate against you for doing so.
+          </p>
+
+          <h2>7. Children</h2>
+          <p>
+            Anchor World is for users <strong>18 years of age and older</strong>.
+            We do not knowingly collect personal information from children.
+            See our <a href="child-safety.html">Child Safety Standards</a>.
+          </p>
+
+          <h2>8. Security</h2>
+          <p>
+            We use industry-standard safeguards (encryption in transit, access controls, hashed passwords).
+            No method of transmission or storage is 100% secure; please use a strong unique password.
+          </p>
+
+          <h2>9. International transfers</h2>
+          <p>
+            We may process data in countries other than your own. Where required, we use appropriate safeguards for such transfers.
+          </p>
+
+          <h2>10. Changes</h2>
+          <p>
+            We may update this policy. We will post the new version with an updated date and, when appropriate, provide additional notice in the app.
+          </p>
+
+          <h2>11. Contact</h2>
+          <p>
+            Privacy: <a href="mailto:privacy@anchorworld.org">privacy@anchorworld.org</a><br />
+            Support: <a href="mailto:support@anchorworld.org">support@anchorworld.org</a><br />
+            Web: <a href="https://anchor-world.netlify.app">anchor-world.netlify.app</a>
+          </p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-bottom">
+        <p>© 2026 Anchor World</p>
+        <p>
+          <a href="terms-of-service.html">Terms</a> ·
+          <a href="support.html">Support</a> ·
+          <a href="account-deletion.html">Delete account</a>
+        </p>
       </div>
     </footer>
-
-    <script>
-      AOS.init({
-        duration: 1000,
-        once: true,
-      });
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
