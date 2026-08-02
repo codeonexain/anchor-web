@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -23,14 +23,21 @@
 
     <nav class="site-nav scrolled" id="navbar">
       <div class="nav-inner">
-        <a class="brand" href="index.html">
-          <img class="brand-logo" src="logo.png" alt="" width="44" height="44" />
+        <a class="brand" href="/">
+          <img class="brand-logo" src="logo.png" alt="Anchor World" width="42" height="42" />
           <span class="brand-text">
             <span class="brand-name">Anchor World</span>
-            <span class="brand-tag">Account deletion</span>
+            <span class="brand-tag">Circles · Posts · Community</span>
           </span>
         </a>
-        <a class="btn btn-ghost nav-cta" href="support.html">Support</a>
+        <div class="nav-links">
+          <a href="/#about">About</a>
+          <a href="/#features">Features</a>
+          <a href="/#how-it-works">How it works</a>
+          <a href="/#download">Download</a>
+          <a href="/support">Support</a>
+        </div>
+        <a class="btn btn-primary nav-cta" href="/#download">Get the app</a>
         <button class="menu-btn" id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
           <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
@@ -40,9 +47,12 @@
     </nav>
 
     <div class="mobile-menu">
-      <a href="index.html">Home</a>
-      <a href="privacy-policy.html">Privacy</a>
-      <a href="support.html">Support</a>
+      <a href="/#about">About</a>
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#download">Download</a>
+      <a href="/support">Support</a>
+      <a href="/#download">Get the app</a>
     </div>
 
     <main class="legal-page">
@@ -101,16 +111,42 @@
           <h2>Questions</h2>
           <p>
             Privacy questions: <a href="mailto:privacy@anchorworld.org">privacy@anchorworld.org</a><br />
-            General help: <a href="support.html">Support</a>
+            General help: <a href="/support">Support</a>
           </p>
         </article>
       </div>
     </main>
 
     <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img class="brand-logo" src="logo.png" alt="Anchor World" width="42" height="42" />
+            <span class="brand-text">
+              <span class="brand-name">Anchor World</span>
+              <span class="brand-tag">Circles · Posts · Community</span>
+            </span>
+          </a>
+          <p>Circles, posts, and community.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="/#features">Features</a>
+          <a href="/#how-it-works">How it works</a>
+          <a href="/#download">Download</a>
+          <a href="/support">Support</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="/account-deletion">Account Deletion</a>
+          <a href="/child-safety">Child Safety</a>
+        </div>
+      </div>
       <div class="wrap footer-bottom">
-        <p>© 2026 Anchor World</p>
-        <p><a href="privacy-policy.html">Privacy Policy</a></p>
+        <p>© 2026 Anchor World | Powered by mTech | All Right Reserved.</p>
+        <p><a href="mailto:support@anchorworld.org">support@anchorworld.org</a></p>
       </div>
     </footer>
     <script src="script.js"></script>

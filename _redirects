@@ -1,9 +1,0 @@
-# Clean URLs for Netlify (App Store / Play Console listing links)
-/privacy-policy    /privacy-policy.html    200
-/privacy           /privacy-policy.html    200
-/terms             /terms-of-service.html  200
-/terms-of-service  /terms-of-service.html  200
-/support           /support.html           200
-/account-deletion  /account-deletion.html  200
-/delete-account    /account-deletion.html  200
-/child-safety      /child-safety.html      200
